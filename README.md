@@ -2,56 +2,74 @@
 
 # Pedro Henrique Andrade
 
-**Desenvolvedor back-end em formação · Java & Spring Boot**
+**Desenvolvedor back-end em formação | Java & Spring Boot**
 
-Análise e Desenvolvimento de Sistemas — IFRS Erechim · 5º semestre
+ADS · IFRS Erechim · 5º semestre · Rio Grande do Sul, Brasil
 
 ![Disponibilidade](https://img.shields.io/badge/Dispon%C3%ADvel_para_est%C3%A1gio_e_j%C3%BAnior-176B48?style=flat-square)
-![Modalidade](https://img.shields.io/badge/Remoto-Brasil-334155?style=flat-square)
+![Modalidade](https://img.shields.io/badge/Prefer%C3%AAncia-remoto-334155?style=flat-square)
 
 </div>
 
+---
+
 ## Sobre mim
 
-Sou estudante de ADS e busco minha primeira oportunidade profissional em tecnologia. Meu foco é desenvolver APIs e aplicações com Java, Spring Boot e bancos de dados relacionais, aplicando os conhecimentos adquiridos em projetos acadêmicos e cursos práticos.
+Estudante de Análise e Desenvolvimento de Sistemas no IFRS Erechim, em busca da primeira oportunidade profissional em TI. Meu foco é back-end com Java, Spring Boot, APIs REST e bancos de dados relacionais.
 
-Tenho interesse em desenvolvimento back-end, integração de sistemas e qualidade de software. Gosto de entender as regras de negócio, organizar o código e documentar as decisões técnicas de cada projeto.
+Nos projetos acadêmicos e de estudo, pratico modelagem de dados, orientação a objetos, validação de entradas, testes automatizados e documentação. Tenho interesse em desenvolvimento, integração de sistemas e qualidade de software.
 
-## Projetos selecionados
+## Projetos em destaque
 
-| Projeto | O que você encontrará | Validação |
-| :--- | :--- | :--- |
-| [**FinVoice**](https://github.com/Liken77/finvoice-ai) | API financeira com Spring AI, comandos de voz, Tool Calling, JPA e MySQL. Evolução de desafio da DIO. | [![Spring AI Tests](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml/badge.svg)](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml) |
-| [**OrderFlow**](https://github.com/Liken77/orderflow-design-patterns) | Simulação de pedidos e pagamentos em Java, com Strategy, Facade, Singleton e testes JUnit. Projeto de curso da DIO. | [![Java Tests](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml/badge.svg)](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml) |
-| [**StockFlow**](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-) | CRUD de produtos em PHP e MySQL, com validação, proteção CSRF e Docker Compose. Projeto acadêmico refatorado. | [![PHP Quality](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml/badge.svg)](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml) |
-| [**Sistema de Biblioteca**](https://github.com/Liken77/Banco-de-Dados-Projeto) | Modelagem relacional, empréstimos, integridade referencial e consultas SQL. Projeto acadêmico. | [![MySQL Validation](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml/badge.svg)](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml) |
+| Projeto | Competências demonstradas | CI |
+| :--- | :--- | :---: |
+| [**FinVoice**](https://github.com/Liken77/finvoice-ai) | API financeira, Spring AI, comandos de voz, JPA e MySQL. Evolução de desafio da DIO. | [![Spring AI Tests](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml/badge.svg)](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml) |
+| [**OrderFlow**](https://github.com/Liken77/orderflow-design-patterns) | Java 17, POO, Strategy, Facade, Singleton e JUnit. Projeto de curso da DIO. | [![Java Tests](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml/badge.svg)](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml) |
+| [**StockFlow**](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-) | CRUD em PHP e MySQL, validações, prepared statements, CSRF e Docker. Projeto acadêmico refatorado. | [![PHP Quality](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml/badge.svg)](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml) |
+| [**Sistema de Biblioteca**](https://github.com/Liken77/Banco-de-Dados-Projeto) | Modelagem relacional, integridade referencial, empréstimos e consultas SQL. Projeto acadêmico. | [![MySQL Validation](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml/badge.svg)](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml) |
 
-Cada repositório apresenta o contexto do projeto, sua estrutura, instruções de execução e os aprendizados técnicos.
+### Explore o código
 
-## Tecnologias utilizadas em projetos
+- [Regra de negócio e resumo financeiro](https://github.com/Liken77/finvoice-ai/blob/main/src/main/java/dio/budgeting/application/GetTransactionSummaryUseCase.java) · [testes do resumo](https://github.com/Liken77/finvoice-ai/blob/main/src/test/java/dio/budgeting/application/GetTransactionSummaryUseCaseTest.java).
+- [Orquestração de pedidos com padrões de projeto](https://github.com/Liken77/orderflow-design-patterns/blob/main/src/main/java/br/com/liken/orderflow/facade/OrderFacade.java) · [testes da Facade](https://github.com/Liken77/orderflow-design-patterns/blob/main/src/test/java/br/com/liken/orderflow/facade/OrderFacadeTest.java).
+- [Validação de produtos em PHP](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/blob/main/src/ProductValidator.php) · [consultas SQL parametrizadas](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/blob/main/src/ProductRepository.php).
+- [Estrutura relacional](https://github.com/Liken77/Banco-de-Dados-Projeto/blob/main/database/schema.sql) · [11 consultas SQL demonstrativas](https://github.com/Liken77/Banco-de-Dados-Projeto/blob/main/database/queries.sql).
+
+Os quatro projetos possuem instruções de execução e workflows de CI. Os projetos Java incluem testes automatizados; StockFlow verifica sintaxe e build, enquanto Biblioteca valida os scripts no MySQL.
+
+## Tecnologias em prática
 
 ![Java](https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-334155?style=flat-square&logo=springboot&logoColor=6DB33F)
 ![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-334155?style=flat-square&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-334155?style=flat-square&logo=css&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-334155?style=flat-square&logo=junit5&logoColor=white)
 
-| Área | Conhecimentos em prática |
+| Área | Conhecimentos aplicados |
 | :--- | :--- |
 | Back-end | Java, Spring Boot, REST, JPA, Spring AI, PHP |
-| Dados | SQL, MySQL, modelagem relacional |
-| Engenharia | POO, padrões de projeto, testes unitários, Git, CI |
-| Ferramentas | Gradle, Docker Compose, GitHub Actions, Linux |
+| Web e dados | HTML, CSS, JavaScript, SQL, MySQL, modelagem relacional |
+| Engenharia | POO, Design Patterns, testes unitários, integração contínua |
+| Ferramentas | Git, Gradle, Docker Compose, GitHub Actions, Linux |
 
 ## Objetivo profissional
 
-Busco oportunidades de **estágio ou desenvolvimento júnior**, preferencialmente remotas, em equipes onde possa contribuir, aprender com profissionais experientes e evoluir como desenvolvedor de software.
+Busco estágio ou vaga júnior, preferencialmente remota, em desenvolvimento de software ou áreas relacionadas à TI. Quero contribuir com uma equipe, aprender com pessoas mais experientes e evoluir tecnicamente por meio de problemas reais.
+
+<details>
+<summary>English summary</summary>
+
+Systems Analysis and Development student at IFRS Erechim, Brazil, seeking a first internship or junior opportunity in technology. My current focus is Java back-end development, REST APIs, relational databases and software quality. My featured repositories contain educational and academic projects, with documentation, implementation examples and CI checks.
+
+</details>
 
 ---
 
-<sub>Rio Grande do Sul, Brasil · <a href="https://github.com/Liken77?tab=repositories">Todos os repositórios</a></sub>
+<div align="center">
+
+[Todos os repositórios](https://github.com/Liken77?tab=repositories) · [Atividade no GitHub](https://github.com/Liken77)
+
+</div>
