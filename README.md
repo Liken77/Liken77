@@ -1,67 +1,57 @@
-<h1 align="center">Pedro Henrique Andrade</h1>
+<div align="center">
 
-<p align="center">
-  Desenvolvedor Back-end Júnior • Java & Spring Boot • ADS no IFRS Erechim
-</p>
+# Pedro Henrique Andrade
 
-<p align="center">
-  Transformo estudos em projetos funcionais, com atenção à organização do código, banco de dados, testes e documentação.
-</p>
+**Desenvolvedor back-end em formação · Java & Spring Boot**
 
----
+Análise e Desenvolvimento de Sistemas — IFRS Erechim · 5º semestre
+
+![Disponibilidade](https://img.shields.io/badge/Dispon%C3%ADvel_para_est%C3%A1gio_e_j%C3%BAnior-176B48?style=flat-square)
+![Modalidade](https://img.shields.io/badge/Remoto-Brasil-334155?style=flat-square)
+
+</div>
 
 ## Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas no IFRS Erechim** e desenvolvedor júnior em formação.
+Sou estudante de ADS e busco minha primeira oportunidade profissional em tecnologia. Meu foco é desenvolver APIs e aplicações com Java, Spring Boot e bancos de dados relacionais, aplicando os conhecimentos adquiridos em projetos acadêmicos e cursos práticos.
 
-Meu foco atual está em **Java, Spring Boot, APIs REST e bancos de dados relacionais**. Também desenvolvo aplicações web com **PHP, JavaScript, HTML e CSS**, o que me deu experiência prática com o fluxo completo entre interface, regras da aplicação e persistência.
+Tenho interesse em desenvolvimento back-end, integração de sistemas e qualidade de software. Gosto de entender as regras de negócio, organizar o código e documentar as decisões técnicas de cada projeto.
 
-Procuro evoluir projetos antigos em vez de apenas escondê-los: reviso modelagem, separo responsabilidades, adiciono validações, testes e documentação para deixar claro o que aprendi em cada etapa.
+## Projetos selecionados
 
-## Projetos em destaque
+| Projeto | O que você encontrará | Validação |
+| :--- | :--- | :--- |
+| [**FinVoice**](https://github.com/Liken77/finvoice-ai) | API financeira com Spring AI, comandos de voz, Tool Calling, JPA e MySQL. Evolução de desafio da DIO. | [![Spring AI Tests](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml/badge.svg)](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml) |
+| [**OrderFlow**](https://github.com/Liken77/orderflow-design-patterns) | Simulação de pedidos e pagamentos em Java, com Strategy, Facade, Singleton e testes JUnit. Projeto de curso da DIO. | [![Java Tests](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml/badge.svg)](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml) |
+| [**StockFlow**](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-) | CRUD de produtos em PHP e MySQL, com validação, proteção CSRF e Docker Compose. Projeto acadêmico refatorado. | [![PHP Quality](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml/badge.svg)](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml) |
+| [**Sistema de Biblioteca**](https://github.com/Liken77/Banco-de-Dados-Projeto) | Modelagem relacional, empréstimos, integridade referencial e consultas SQL. Projeto acadêmico. | [![MySQL Validation](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml/badge.svg)](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml) |
 
-### [FinVoice — Assistente Financeiro por Voz](https://github.com/Liken77/finvoice-ai)
+Cada repositório apresenta o contexto do projeto, sua estrutura, instruções de execução e os aprendizados técnicos.
 
-Evolução do desafio de Spring AI da DIO, desenvolvida com **Java, Spring Boot e Spring AI**. A aplicação registra, consulta e resume transações por REST ou comandos de voz, usando MySQL, Docker, testes automatizados e integração contínua.
+## Tecnologias utilizadas em projetos
 
-**O que evoluí:** resumo financeiro por categoria, validações de domínio e upload, tratamento padronizado de erros, correção da unidade monetária e separação entre testes locais e integrações com a OpenAI.
+![Java](https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-334155?style=flat-square&logo=springboot&logoColor=6DB33F)
+![MySQL](https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-334155?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-334155?style=flat-square&logo=css&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-334155?style=flat-square&logo=junit5&logoColor=white)
 
-### [OrderFlow — Design Patterns com Java](https://github.com/Liken77/orderflow-design-patterns)
-
-Aplicação Java autoral que simula a finalização de pedidos e demonstra **Singleton, Strategy e Facade** em um problema concreto. Possui Gradle Wrapper, testes com JUnit e workflow no GitHub Actions.
-
-**O que demonstra:** baixo acoplamento, troca de comportamento sem `if-else` crescente, validação de entrada e uso de `BigDecimal` para valores monetários.
-
-### [StockFlow — Gerenciador de Produtos em PHP](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-)
-
-CRUD acadêmico evoluído para uma aplicação organizada com **PHP 8, MySQL, HTML, CSS, JavaScript e Docker**. Permite cadastrar, pesquisar, editar e excluir produtos em uma interface responsiva.
-
-**O que evoluí:** estrutura `public/` e `src/`, prepared statements, proteção CSRF, validação no servidor, configuração por ambiente e execução reproduzível com Docker Compose.
-
-## Outros projetos
-
-- [Sistema de Biblioteca — Banco de Dados MySQL](https://github.com/Liken77/Banco-de-Dados-Projeto): modelagem relacional, relacionamentos N:N, integridade referencial, dados de demonstração e consultas com `JOIN`, agregações e `GROUP BY`.
-
-## Tecnologias
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+| Área | Conhecimentos em prática |
+| :--- | :--- |
+| Back-end | Java, Spring Boot, REST, JPA, Spring AI, PHP |
+| Dados | SQL, MySQL, modelagem relacional |
+| Engenharia | POO, padrões de projeto, testes unitários, Git, CI |
+| Ferramentas | Gradle, Docker Compose, GitHub Actions, Linux |
 
 ## Objetivo profissional
 
-Busco oportunidades de **estágio ou desenvolvimento júnior**, principalmente em back-end Java, nas quais eu possa contribuir com projetos reais e continuar evoluindo com boas práticas de engenharia de software.
+Busco oportunidades de **estágio ou desenvolvimento júnior**, preferencialmente remotas, em equipes onde possa contribuir, aprender com profissionais experientes e evoluir como desenvolvedor de software.
 
-<p align="center">
-  <a href="https://github.com/Liken77">github.com/Liken77</a>
-</p>
+---
 
+<sub>Rio Grande do Sul, Brasil · <a href="https://github.com/Liken77?tab=repositories">Todos os repositórios</a></sub>
