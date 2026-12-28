@@ -34,6 +34,16 @@ Uma API que recebe comandos em áudio, interpreta intenções e registra ou cons
 
 OrderFlow também nasceu de um desafio da DIO; StockFlow e Biblioteca são projetos acadêmicos revisados. Os badges mostram o estado dos workflows: Java com testes automatizados, PHP com validação de sintaxe e build, e Biblioteca com execução dos scripts SQL.
 
+## Outros trabalhos acadêmicos
+
+| Projeto | Competências e contexto |
+| :--- | :--- |
+| [**Rabbit Jumper — Fio Partido**](projects/rabbit-jumper.md) | Jogo 2D em GDevelop 5, lógica por eventos, checkpoints e pontuação. Projeto individual entregue no Demo Day. |
+| [**Energy Guard**](projects/energy-guard.md) | Projeto Integrador em equipe para estimativa de consumo de energia: requisitos, modelagem e regras de negócio documentadas. |
+| [**Destiny RPG**](projects/destiny-rpg.md) | Especificação de aplicativo móvel com React Native, integração REST e persistência local planejada. |
+
+As páginas apresentam o contexto e o escopo verificado de cada trabalho; o código-fonte não está incluído nelas.
+
 ## Tecnologias em prática
 
 ![Java](https://img.shields.io/badge/Java-253C50?style=flat-square&logo=openjdk&logoColor=white)
