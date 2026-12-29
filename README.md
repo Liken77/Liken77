@@ -6,7 +6,7 @@
 
 Disponível para estágio ou vaga júnior em TI · Preferência por trabalho remoto
 
-[LinkedIn](https://www.linkedin.com/in/pedro-henrique-andrade-b38b35268/) · [Repositórios](https://github.com/Liken77?tab=repositories) · [Projetos em destaque](#projetos-em-destaque)
+[**Portfólio interativo**](https://liken77.github.io/) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-andrade-b38b35268/) · [Repositórios](https://github.com/Liken77?tab=repositories) · [Projetos em destaque](#projetos-em-destaque)
 
 </div>
 
