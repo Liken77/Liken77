@@ -1,67 +1,72 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Pedro Henrique Andrade — Desenvolvedor back-end em formação, Java e Spring Boot" width="100%">
+<img src="assets/profile-banner.svg" alt="Liken.dev — Desenvolvimento Web e Back-end" width="100%">
 
-**Análise e Desenvolvimento de Sistemas · IFRS Erechim**
+# Pedro Henrique Andrade
 
-Disponível para estágio ou vaga júnior em TI · Preferência por trabalho remoto
+**Desenvolvedor Web & Back-end | ADS — IFRS Erechim**
 
-[**Portfólio interativo**](https://liken77.github.io/) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-andrade-b38b35268/) · [Repositórios](https://github.com/Liken77?tab=repositories) · [Projetos em destaque](#projetos-em-destaque)
+Disponível para estágio e oportunidades júnior, com preferência por trabalho remoto.
+
+[**Portfólio interativo**](https://liken77.github.io/) · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-andrade-b38b35268/) · [Repositórios](https://github.com/Liken77?tab=repositories)
 
 </div>
 
-Estudante de ADS com foco em Java, Spring Boot e APIs REST. Pratico desenvolvimento back-end, modelagem de dados, testes e integração de sistemas em projetos acadêmicos e de formação complementar.
+Desenvolvo aplicações web e back-end com foco em organização, regras de negócio, interfaces responsivas, APIs REST e bancos relacionais. Estudo Análise e Desenvolvimento de Sistemas no IFRS e evoluo projetos acadêmicos e pessoais com documentação, testes e controle de versão.
 
 ## Projetos em destaque
 
-### [FinVoice — Assistente financeiro por voz](https://github.com/Liken77/finvoice-ai)
+### [Liken.dev — Portfólio interativo](https://github.com/Liken77/liken77.github.io)
 
-[![Spring AI Tests](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml/badge.svg)](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml)
+Aplicação web autoral com estudos de caso, simuladores técnicos e assistente baseado em regras. HTML, CSS e JavaScript modular, sem dependências de runtime.
 
-Uma API que recebe comandos em áudio, interpreta intenções e registra ou consulta transações financeiras. Evolução de um desafio da DIO, com separação entre domínio, aplicação e infraestrutura.
+[Visitar aplicação](https://liken77.github.io/) · [Código](https://github.com/Liken77/liken77.github.io/blob/main/engine.js) · [Testes](https://github.com/Liken77/liken77.github.io/tree/main/tests)
 
-**Java 25 · Spring Boot · Spring AI · JPA · MySQL**
+### [FinVoice AI — Assistente financeiro por voz](https://github.com/Liken77/finvoice-ai)
 
-[Ver projeto](https://github.com/Liken77/finvoice-ai) · [Casos de uso](https://github.com/Liken77/finvoice-ai/tree/main/src/main/java/dio/budgeting/application) · [Testes](https://github.com/Liken77/finvoice-ai/tree/main/src/test/java/dio/budgeting)
+API de estudo com registro e consulta de transações, transcrição, Tool Calling e resposta em áudio. Evolução de desafio da DIO. **Java 25 · Spring Boot · Spring AI · MySQL**
 
-### Outros projetos
+[Casos de uso](https://github.com/Liken77/finvoice-ai/tree/main/src/main/java/dio/budgeting/application) · [Testes](https://github.com/Liken77/finvoice-ai/tree/main/src/test/java/dio/budgeting) · [CI](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml)
 
-| Projeto | O que demonstra |
-| :--- | :--- |
-| [**OrderFlow**](https://github.com/Liken77/orderflow-design-patterns)<br> [![Java Tests](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml/badge.svg)](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml) | Simulador de pedidos e pagamentos com Java 17, Strategy, Facade, Singleton e JUnit. [Código](https://github.com/Liken77/orderflow-design-patterns/blob/main/src/main/java/br/com/liken/orderflow/facade/OrderFacade.java) · [Testes](https://github.com/Liken77/orderflow-design-patterns/blob/main/src/test/java/br/com/liken/orderflow/facade/OrderFacadeTest.java) |
-| [**StockFlow**](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-)<br> [![PHP Quality](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml/badge.svg)](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml) | CRUD de estoque com PHP e MySQL, validação, consultas parametrizadas, CSRF e Docker. [Validação](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/blob/main/src/ProductValidator.php) · [Persistência](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/blob/main/src/ProductRepository.php) |
-| [**Sistema de Biblioteca**](https://github.com/Liken77/Banco-de-Dados-Projeto)<br> [![MySQL Validation](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml/badge.svg)](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml) | Modelo relacional de acervo e empréstimos, constraints e 11 consultas SQL. [Modelo](https://github.com/Liken77/Banco-de-Dados-Projeto/blob/main/database/schema.sql) · [Consultas](https://github.com/Liken77/Banco-de-Dados-Projeto/blob/main/database/queries.sql) |
+### [StockFlow — Gerenciador de produtos](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-)
 
-OrderFlow também nasceu de um desafio da DIO; StockFlow e Biblioteca são projetos acadêmicos revisados. Os badges mostram o estado dos workflows: Java com testes automatizados, PHP com validação de sintaxe e build, e Biblioteca com execução dos scripts SQL.
+CRUD web de estoque com PHP, MySQL, JavaScript, validação, consultas parametrizadas e proteção CSRF. Projeto acadêmico refatorado.
 
-## Outros trabalhos acadêmicos
+[Código](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/tree/main/src) · [CI](https://github.com/Liken77/Trabalho-Front-end-Web-php-Js-Css-/actions/workflows/php-quality.yml)
 
-| Projeto | Competências e contexto |
-| :--- | :--- |
-| [**Rabbit Jumper — Fio Partido**](projects/rabbit-jumper.md) | Jogo 2D em GDevelop 5, lógica por eventos, checkpoints e pontuação. Projeto individual entregue no Demo Day. |
-| [**Energy Guard**](projects/energy-guard.md) | Projeto Integrador em equipe para estimativa de consumo de energia: requisitos, modelagem e regras de negócio documentadas. |
-| [**Destiny RPG**](projects/destiny-rpg.md) | Especificação de aplicativo móvel com React Native, integração REST e persistência local planejada. |
+### [OrderFlow — Design Patterns](https://github.com/Liken77/orderflow-design-patterns)
 
-As páginas apresentam o contexto e o escopo verificado de cada trabalho; o código-fonte não está incluído nelas.
+Simulador Java de pedidos e pagamentos com Strategy, Facade, Singleton e testes JUnit. Evolução de desafio da DIO; não realiza cobranças reais.
 
-## Tecnologias em prática
+[Código](https://github.com/Liken77/orderflow-design-patterns/tree/main/src/main/java) · [Testes](https://github.com/Liken77/orderflow-design-patterns/tree/main/src/test/java) · [CI](https://github.com/Liken77/orderflow-design-patterns/actions/workflows/java-tests.yml)
 
-![Java](https://img.shields.io/badge/Java-253C50?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-253C50?style=flat-square&logo=springboot&logoColor=81D38A)
-![MySQL](https://img.shields.io/badge/MySQL-253C50?style=flat-square&logo=mysql&logoColor=9ADAE8)
-![PHP](https://img.shields.io/badge/PHP-253C50?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-253C50?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Docker](https://img.shields.io/badge/Docker-253C50?style=flat-square&logo=docker&logoColor=80D4FF)
-![JUnit](https://img.shields.io/badge/JUnit-253C50?style=flat-square&logo=junit5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-253C50?style=flat-square&logo=git&logoColor=white)
+### [Sistema de Biblioteca — MySQL](https://github.com/Liken77/Banco-de-Dados-Projeto)
 
-- **Back-end:** REST, Spring Boot, Spring AI, JPA, PHP e SQL.
-- **Engenharia:** orientação a objetos, design patterns, testes, GitHub Actions e Gradle.
-- **Ambiente:** Linux, Docker Compose, HTML, CSS e JavaScript.
+Modelagem relacional de acervo e empréstimos, integridade referencial e consultas SQL. Projeto acadêmico revisado.
 
-<details>
-<summary>English summary</summary>
+[Modelo de dados](https://github.com/Liken77/Banco-de-Dados-Projeto/blob/main/database/schema.sql) · [Consultas](https://github.com/Liken77/Banco-de-Dados-Projeto/blob/main/database/queries.sql) · [CI](https://github.com/Liken77/Banco-de-Dados-Projeto/actions/workflows/mysql-validation.yml)
 
-I'm a Systems Analysis and Development student at IFRS Erechim, Brazil, seeking an internship or junior software development role. My focus is Java back-end development, Spring Boot, REST APIs, relational databases and software quality. My featured repositories showcase coursework and training projects with implementation examples, documentation, and CI checks.
+## Tecnologias
 
-</details>
+- **Web:** HTML, CSS, JavaScript e PHP.
+- **Back-end:** Java, Spring Boot, APIs REST, JPA e SQL.
+- **Qualidade e ferramentas:** Git, GitHub Actions, JUnit, Gradle, Docker Compose e Linux.
+- **Em desenvolvimento:** React, React Native e C++.
+
+## Outros trabalhos
+
+- [Energy Guard](projects/energy-guard.md) — Projeto Integrador em equipe para estimativa de consumo energético.
+- [Destiny RPG](projects/destiny-rpg.md) — Especificação de aplicativo móvel para organização de aventuras, com React Native e integração REST.
+- [Rabbit Jumper](projects/rabbit-jumper.md) — Jogo de plataforma 2D desenvolvido individualmente em GDevelop 5.
+
+Esses três estudos de caso documentam trabalhos acadêmicos; o código-fonte não está disponível nestas páginas.
+
+### Crônicas de Umbral
+
+Projeto autoral de longo prazo, combinando criação de sistemas para RPG, regras, documentação e desenvolvimento de uma plataforma web. A propriedade intelectual e o código-fonte do produto permanecem privados. Consulte a [apresentação pública no portfólio](https://liken77.github.io/).
+
+## English
+
+Systems Analysis and Development student at IFRS Erechim, Brazil, seeking internship or junior software development opportunities. My focus is web and Java back-end development, REST APIs, relational databases, and software quality.
+
+[Visit my portfolio](https://liken77.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/pedro-henrique-andrade-b38b35268/)
